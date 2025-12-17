@@ -1,3 +1,23 @@
-[gd_scene format=3 uid="uid://jcgu0xfsp1yl"]
+[gd_scene load_steps=3 format=3 uid="uid://jcgu0xfsp1yl"]
+
+[ext_resource type="Script" uid="uid://cjaeg22hwxbcu" path="res://scenes/player.gd" id="1_g2els"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3vyb7"]
+size = Vector2(14, 31)
 
 [node name="player" type="CharacterBody2D"]
+position = Vector2(0, 1)
+script = ExtResource("1_g2els")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -16.5)
+shape = SubResource("RectangleShape2D_3vyb7")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -8.0
+offset_top = -33.0
+offset_right = 8.0
+offset_bottom = -1.0
+color = Color(1, 0.43137255, 0.43137255, 1)

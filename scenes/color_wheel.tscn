@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://cvimciq2pyigg"]
+
+[ext_resource type="Texture2D" uid="uid://kwnfbv7p6jc2" path="res://assets/color_wheel.png" id="1_n5rn6"]
+[ext_resource type="Script" uid="uid://1jtr22gqnc14" path="res://scenes/color_wheel.gd" id="1_q23va"]
+
+[node name="ColorWheel" type="Area2D"]
+script = ExtResource("1_q23va")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+position = Vector2(1, 0)
+texture = ExtResource("1_n5rn6")
+
+[node name="RedArea" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-31, 0, -26, 15, -13, 27, 0, 30, 14, 28, 26, 17, 32, 0)
+
+[node name="GreenArea" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(32, -1, 29, -16, 17, -27, 0, -32, -19, -25, -26, -16, -31, -1)
