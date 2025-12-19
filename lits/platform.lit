@@ -1,0 +1,40 @@
+@code_type gdscript .gd
+@comment_type # %s
+
+@s platform
+
+--- platform.gd
+extends StaticBody2D
+# @{export_vars}
+@{onready_vars}
+# @{vars}
+@{builtin_functions}
+@{custom_functions}
+---
+
+--- builtin_functions
+func _ready() -> void:
+	visible = false
+	col.disabled = true
+	var light_shape = get_node('LightShape')
+	light_shape.turn_on.connect(_on_turn_on)
+---
+
+--- onready_vars
+@onready var col = $CollisionShape2D
+---
+
+
+--- builtin_functions +=
+# func _physics_process() -> void:
+# 	pass
+---
+
+
+--- custom_functions
+func _on_turn_on():
+	visible = true
+	col.disabled = false
+	print("ON!")
+---
+
