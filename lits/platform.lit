@@ -15,13 +15,14 @@ extends StaticBody2D
 --- builtin_functions
 func _ready() -> void:
 	visible = false
-	col.disabled = true
-	var light_shape = get_node('LightShape')
-	light_shape.turn_on.connect(_on_turn_on)
+	# col.disabled = true # 
+	var laser = get_node('/root/Main/Player/Gun/LightBeam') 
+	laser.shine.connect(_on_laser_hit)
 ---
 
 --- onready_vars
 @onready var col = $CollisionShape2D
+@onready var lb = get_node("LightShape/LightBox")
 ---
 
 
@@ -32,9 +33,11 @@ func _ready() -> void:
 
 
 --- custom_functions
-func _on_turn_on():
-	visible = true
-	col.disabled = false
-	print("ON!")
+func _on_laser_hit(obj):
+	# print("object is", obj) # debug
+	if obj == self.lb:
+		visible = true
+		# col.disabled = false
+		print("ON!")
 ---
 

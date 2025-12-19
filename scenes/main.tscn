@@ -1,11 +1,599 @@
-[gd_scene load_steps=3 format=3 uid="uid://cjeedfhqifd8"]
+[gd_scene load_steps=5 format=3 uid="uid://cjeedfhqifd8"]
 
 [ext_resource type="PackedScene" uid="uid://5lwnju6olfys" path="res://scenes/level.tscn" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://betigghb0fn5b" path="res://scripts/main.gd" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://jcgu0xfsp1yl" path="res://scenes/player.tscn" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bhygwhtbwwe58" path="res://scenes/platform.tscn" id="4_jyhfs"]
 
 [node name="Main" type="Node"]
+script = ExtResource("1_sugp2")
 
 [node name="Level" parent="." instance=ExtResource("1_0wfyh")]
 
-[node name="player" parent="." instance=ExtResource("2_sugp2")]
-position = Vector2(149, 157)
+[node name="Player" parent="." instance=ExtResource("2_sugp2")]
+position = Vector2(50, 348)
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(67, 494)
+
+[node name="Platform2" parent="Node2D" instance=ExtResource("4_jyhfs")]
+
+[node name="Platform" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(38, -86)
+
+[node name="Platform3" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(726, -182)
+
+[node name="Platform4" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(742, -182)
+
+[node name="Platform5" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(757, -182)
+
+[node name="Platform6" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(774, -182)
+
+[node name="Platform7" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(791, -182)
+
+[node name="Platform8" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(806, -182)
+
+[node name="Platform9" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(823, -182)
+
+[node name="Platform10" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(835, -182)
+
+[node name="Platform11" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(852, -182)
+
+[node name="Platform12" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(870, -198)
+
+[node name="Platform13" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(887, -198)
+
+[node name="Platform14" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(901, -198)
+
+[node name="Platform15" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(997, -166)
+
+[node name="Platform16" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1014, -166)
+
+[node name="Platform17" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1028, -166)
+
+[node name="Platform18" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1045, -166)
+
+[node name="Platform21" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1157, -102)
+
+[node name="Platform22" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1171, -102)
+
+[node name="Platform23" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1188, -102)
+
+[node name="Platform24" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1190, -86)
+
+[node name="Platform25" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1204, -86)
+
+[node name="Platform26" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1221, -86)
+
+[node name="Platform31" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1367, -230)
+
+[node name="Platform32" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1381, -230)
+
+[node name="Platform33" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1398, -230)
+
+[node name="Platform19" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1045, -150)
+
+[node name="Platform20" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1061, -150)
+
+[node name="Platform27" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1285, -134)
+
+[node name="Platform28" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1301, -134)
+
+[node name="Platform29" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1318, -166)
+
+[node name="Platform30" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1334, -166)
+
+[node name="Platform34" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1414, -230)
+
+[node name="Platform35" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1430, -230)
+
+[node name="Platform36" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1494, -310)
+
+[node name="Platform37" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1508, -310)
+
+[node name="Platform38" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1525, -310)
+
+[node name="Platform39" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1541, -310)
+
+[node name="Platform40" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1557, -310)
+
+[node name="Platform41" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1573, -310)
+
+[node name="Platform42" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1669, -22)
+
+[node name="Platform43" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1683, -22)
+
+[node name="Platform44" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1700, -22)
+
+[node name="Platform45" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1716, -22)
+
+[node name="Platform46" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1732, -22)
+
+[node name="Platform47" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1748, -22)
+
+[node name="Platform50" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1814, -69)
+
+[node name="Platform51" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1828, -69)
+
+[node name="Platform52" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1845, -69)
+
+[node name="Platform53" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1861, -69)
+
+[node name="Platform54" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1877, -69)
+
+[node name="Platform55" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1893, -69)
+
+[node name="Platform56" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1925, -119)
+
+[node name="Platform57" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1941, -119)
+
+[node name="Platform58" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1973, -182)
+
+[node name="Platform59" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1989, -182)
+
+[node name="Platform60" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2006, -182)
+
+[node name="Platform61" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2022, -182)
+
+[node name="Platform62" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2036, -182)
+
+[node name="Platform48" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1781, -53)
+
+[node name="Platform63" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2085, -262)
+
+[node name="Platform64" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2101, -262)
+
+[node name="Platform65" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2118, -262)
+
+[node name="Platform66" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2133, -278)
+
+[node name="Platform67" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2148, -278)
+
+[node name="Platform68" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2214, -246)
+
+[node name="Platform69" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2229, -246)
+
+[node name="Platform70" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2278, -246)
+
+[node name="Platform71" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2293, -246)
+
+[node name="Platform72" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2310, -246)
+
+[node name="Platform73" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2325, -246)
+
+[node name="Platform74" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2342, -246)
+
+[node name="Platform75" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2356, -262)
+
+[node name="Platform76" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2373, -262)
+
+[node name="Platform77" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2454, -278)
+
+[node name="Platform78" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2471, -278)
+
+[node name="Platform79" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2488, -278)
+
+[node name="Platform80" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2505, -278)
+
+[node name="Platform81" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2522, -278)
+
+[node name="Platform82" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2539, -278)
+
+[node name="Platform83" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2555, -278)
+
+[node name="Platform84" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2572, -278)
+
+[node name="Platform85" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2589, -278)
+
+[node name="Platform86" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2606, -278)
+
+[node name="Platform88" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2623, -278)
+
+[node name="Platform89" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2640, -278)
+
+[node name="Platform87" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2742, -294)
+
+[node name="Platform91" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2759, -294)
+
+[node name="Platform92" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2773, -294)
+
+[node name="Platform93" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2790, -278)
+
+[node name="Platform94" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2822, -294)
+
+[node name="Platform96" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3030, -311)
+
+[node name="Platform95" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2805, -294)
+
+[node name="Platform90" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2725, -294)
+
+[node name="Platform97" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2967, -294)
+
+[node name="Platform98" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2984, -294)
+
+[node name="Platform99" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2998, -294)
+
+[node name="Platform101" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3015, -294)
+
+[node name="Platform102" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3078, -198)
+
+[node name="Platform103" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3092, -198)
+
+[node name="Platform104" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3109, -198)
+
+[node name="Platform105" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3126, -198)
+
+[node name="Platform106" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3140, -198)
+
+[node name="Platform107" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3157, -198)
+
+[node name="Platform116" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3334, -198)
+
+[node name="Platform117" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3351, -198)
+
+[node name="Platform118" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3365, -198)
+
+[node name="Platform119" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3382, -198)
+
+[node name="Platform120" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3398, -198)
+
+[node name="Platform121" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3414, -183)
+
+[node name="Platform122" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3428, -183)
+
+[node name="Platform123" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3445, -183)
+
+[node name="Platform124" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3461, -183)
+
+[node name="Platform125" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3479, -183)
+
+[node name="Platform126" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3495, -183)
+
+[node name="Platform127" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3509, -214)
+
+[node name="Platform128" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3525, -214)
+
+[node name="Platform129" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3540, -262)
+
+[node name="Platform130" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3556, -262)
+
+[node name="Platform131" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3590, -310)
+
+[node name="Platform132" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3606, -310)
+
+[node name="Platform133" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3638, -358)
+
+[node name="Platform134" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3654, -358)
+
+[node name="Platform135" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3671, -358)
+
+[node name="Platform136" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3687, -358)
+
+[node name="Platform137" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3717, -390)
+
+[node name="Platform138" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3733, -390)
+
+[node name="Platform139" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3766, -423)
+
+[node name="Platform140" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3782, -423)
+
+[node name="Platform141" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3800, -423)
+
+[node name="Platform142" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3816, -423)
+
+[node name="Platform143" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3833, -423)
+
+[node name="Platform144" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3849, -423)
+
+[node name="Platform145" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3864, -247)
+
+[node name="Platform146" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3880, -247)
+
+[node name="Platform147" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3898, -247)
+
+[node name="Platform148" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3914, -247)
+
+[node name="Platform149" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3931, -247)
+
+[node name="Platform150" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3947, -247)
+
+[node name="Platform151" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3964, -247)
+
+[node name="Platform152" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3980, -247)
+
+[node name="Platform153" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3998, -247)
+
+[node name="Platform154" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4014, -247)
+
+[node name="Platform157" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4031, -247)
+
+[node name="Platform155" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4117, 9)
+
+[node name="Platform156" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4133, 9)
+
+[node name="Platform158" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4150, 9)
+
+[node name="Platform159" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4166, 9)
+
+[node name="Platform160" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4182, 9)
+
+[node name="Platform161" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4198, 9)
+
+[node name="Platform162" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4215, 9)
+
+[node name="Platform163" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4231, 9)
+
+[node name="Platform168" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4248, 9)
+
+[node name="Platform164" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4310, 10)
+
+[node name="Platform165" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4326, 10)
+
+[node name="Platform166" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4343, 10)
+
+[node name="Platform167" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4359, 10)
+
+[node name="Platform169" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4376, 10)
+
+[node name="Platform170" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4392, 10)
+
+[node name="Platform171" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4409, 10)
+
+[node name="Platform172" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4425, 10)
+
+[node name="Platform173" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4442, 10)
+
+[node name="Platform174" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4550, 10)
+
+[node name="Platform175" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4566, 10)
+
+[node name="Platform176" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4583, 10)
+
+[node name="Platform177" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4599, 10)
+
+[node name="Platform178" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4616, -67)
+
+[node name="Platform179" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4632, -150)
+
+[node name="Platform180" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4649, -232)
+
+[node name="Platform181" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4666, -311)
+
+[node name="Platform182" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4693, -358)
+
+[node name="Platform183" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4710, -358)
+
+[node name="Platform184" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4727, -358)
+
+[node name="Platform185" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4744, -358)
+
+[node name="Platform186" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4761, -358)
+
+[node name="Platform187" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4761, -358)
+
+[node name="Platform188" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4778, -358)
+
+[node name="Platform189" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(4794, -358)
+
+[node name="Platform190" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(5062, 9)
+
+[node name="Platform191" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(5079, 9)
+
+[node name="Platform192" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(5095, 9)
+
+[node name="Platform108" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3173, -261)
+
+[node name="Platform109" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3187, -261)
+
+[node name="Platform110" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3204, -261)
+
+[node name="Platform111" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3222, -310)
+
+[node name="Platform112" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3238, -326)
+
+[node name="Platform113" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3255, -326)
+
+[node name="Platform114" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3271, -342)
+
+[node name="Platform115" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(3288, -342)
+
+[node name="Platform100" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(2950, -294)
+
+[node name="Platform49" parent="Node2D" instance=ExtResource("4_jyhfs")]
+position = Vector2(1797, -53)
+
+[node name="Label" type="Label" parent="Node2D"]
+offset_left = 5126.0
+offset_top = -41.0
+offset_right = 5191.0
+offset_bottom = 72.0
+text = "you win!"

@@ -1,29 +1,20 @@
-@code_type gdscript .gd
-@comment_type # %s
-
-@s light_box
-
---- light_shape.gd
-extends Area2D
+# gun.gd
+extends Sprite2D
 # @{export_vars}
 # @{onready_vars}
-signal turn_on
 # @{vars}
 # @{builtin_functions}
 # @{custom_functions}
 
 
+@onready var laser := $LightBeam
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	var laser = get_node('/root/Main/Player/Gun/LightBeam') 
-	laser.shine.connect(_on_laser_shine)
+	pass
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
-
-func _on_laser_shine():
-	turn_on.emit()
----
-
+	look_at(get_global_mouse_position())
+	laser.set_is_casting(Input.is_action_pressed("fire"))

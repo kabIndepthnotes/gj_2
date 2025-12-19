@@ -61,7 +61,7 @@ func _ready() -> void:
 	line_2d.visible = false
 	set_color(color)
 	set_is_casting(is_casting)
-	print(is_casting)
+	# print(is_casting)
 	set_collide_with_areas(true)
 ---
 
@@ -98,9 +98,10 @@ if is_casting:
 	var target = get_collider() # A CollisionObject2D.
 	print(target) # debug
 	var shape_id = get_collider_shape() # The shape index in the collider.
-	# var owner_id = target.shape_find_owner(shape_id) # The owner ID in the collider.
-	# var shape = target.shape_owner_get_owner(owner_id)
-	shine.emit()
+	var owner_id = target.shape_find_owner(shape_id) # The owner ID in the collider.
+	var shape = target.shape_owner_get_owner(owner_id)
+	# shine.emit()
+	emit_signal("shine", shape)
 	# target._on_laser_shine()
 ---
 

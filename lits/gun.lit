@@ -16,7 +16,6 @@ extends Sprite2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	laser.connect("shine", callable(self, "_on_laser_hit"))
 	pass
 
 

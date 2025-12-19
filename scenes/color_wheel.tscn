@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://cvimciq2pyigg"]
 
 [ext_resource type="Texture2D" uid="uid://kwnfbv7p6jc2" path="res://assets/color_wheel.png" id="1_n5rn6"]
-[ext_resource type="Script" uid="uid://1jtr22gqnc14" path="res://scenes/color_wheel.gd" id="1_q23va"]
+[ext_resource type="Script" uid="uid://dibwgtjj0vxpr" path="res://scripts/color_wheel.gd" id="1_q23va"]
 
 [node name="ColorWheel" type="Area2D"]
 script = ExtResource("1_q23va")
