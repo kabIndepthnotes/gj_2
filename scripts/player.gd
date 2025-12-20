@@ -25,8 +25,9 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
+	move_and_slide()
+func _process(delta: float) -> void:
 	if position.y > floor_height:
 		get_tree().reload_current_scene()
-	move_and_slide()
 
 # @{custom_functions}

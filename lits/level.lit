@@ -6,9 +6,9 @@
 --- level.gd
 extends Node2D
 # @{export_vars}
-@{onready_vars}
+# @{onready_vars}
 # @{vars}
-@{builtin_functions}
+# @{builtin_functions}
 # @{custom_functions}
 
 

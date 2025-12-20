@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://c4lp3xsowdfjs"]
+[gd_scene load_steps=5 format=3 uid="uid://c4lp3xsowdfjs"]
 
 [ext_resource type="Texture2D" uid="uid://dt6rck28ydcxv" path="res://icon.svg" id="1_x77fm"]
 [ext_resource type="Script" uid="uid://brupf2kmt2wm4" path="res://scripts/gun.gd" id="2_gp1hk"]
 [ext_resource type="Script" uid="uid://btaxm5eimjww1" path="res://scripts/light_beam.gd" id="2_og67c"]
+[ext_resource type="Script" uid="uid://d1o7wn5nt4r1l" path="res://scenes/light_beam_2.gd" id="4_qd4js"]
 
 [node name="Gun" type="Sprite2D"]
 position = Vector2(67, 80.25)
@@ -11,6 +12,7 @@ texture = ExtResource("1_x77fm")
 script = ExtResource("2_gp1hk")
 
 [node name="LightBeam" type="RayCast2D" parent="."]
+position = Vector2(-4.571429, -27.42857)
 enabled = false
 collision_mask = 2
 script = ExtResource("2_og67c")
@@ -22,3 +24,15 @@ scale = Vector2(1.9578204, 4.0047607)
 points = PackedVector2Array(0, 0, 582.857, 0)
 begin_cap_mode = 2
 end_cap_mode = 2
+
+[node name="LightBeam2" type="RayCast2D" parent="."]
+position = Vector2(0, -76.190475)
+enabled = false
+collision_mask = 2
+script = ExtResource("4_qd4js")
+
+[node name="LightBeam3" type="RayCast2D" parent="."]
+position = Vector2(0, 70.09523)
+enabled = false
+collision_mask = 2
+script = ExtResource("4_qd4js")
